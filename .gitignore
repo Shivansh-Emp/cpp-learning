@@ -1,0 +1,13 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+main
+run
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
