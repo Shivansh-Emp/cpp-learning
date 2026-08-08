@@ -1,116 +1,58 @@
-# C++ Learning Journey (Phase 2)
+# Phase 2 — Intermediate C++
 
-## Progress
+This folder contains programs covering intermediate C++ concepts.
+The programs continue from Program 51 and gradually introduce more advanced concepts through practice.
 
-🚧 Current Phase: Intermediate C++
+## Programs
 
-Programs Completed: 0
+### Pointers — 51 to 60
 
----
+| No. | Program | Concept |
+| --- | --- | --- |
+| 51 | Pointer Basics | Pointer declaration, addresses and dereferencing |
+| 52 | Modify Value Using Pointer | Modifying variables through pointers |
+| 53 | Pointer Reassignment | Changing what a pointer points to |
+| 54 | Swap Using Pointers | Passing pointers to functions |
+| 55 | Array and Pointer Basics | Relationship between arrays and pointers |
+| 56 | Pointer Arithmetic | Incrementing and moving pointers |
+| 57 | Array Traversal Using Pointers | Traversing arrays with pointers |
+| 58 | Sum Array Using Pointer Function | Passing arrays through pointers |
+| 59 | Dynamic Memory Allocation | `new` and `delete[]` |
+| 60 | Pointer Array Toolkit | Combining pointers, functions and dynamic memory |
 
-# Topics Covered
+### Strings — 61 to 65
 
-## 01. Pointers
+| No. | Program | Concept |
+| --- | --- | --- |
+| 61 | String Length | Finding length using `'\0'` |
+| 62 | Reverse String | Reversing a string in place |
+| 63 | Palindrome String | Comparing characters from both ends |
+| 64 | Count Vowels | Character checking and counting |
+| 65 | Copy String | Copying strings using character arrays |
 
-- Pointer Basics
-- Address Operator (&)
-- Dereference Operator (*)
-- Pointer Arithmetic
-- Arrays and Pointers
-- Pointer Functions
-- Dynamic Memory Allocation (new/delete)
+## Current Progress
 
----
+- **Programs completed:** 65
+- **Pointers:** 10/10 complete
+- **Strings:** 5/10 complete
+- **Current program:** 65
 
-## 02. Strings
+## Topics Covered
 
-- Character Arrays
-- C-Strings
-- String Functions
-- std::string
-- String Manipulation
-- Palindrome using Strings
-- Reverse String
+- Pointers
+- Pointer arithmetic
+- Arrays and pointers
+- Functions with pointers
+- Dynamic memory allocation
+- C-style strings
+- String traversal
+- Character comparison
+- Basic string manipulation
 
----
+## Upcoming
 
-## 03. Structures
-
-- Defining Structures
-- Structure Variables
-- Array of Structures
-- Nested Structures
-- Passing Structures to Functions
-
----
-
-## 04. Recursion
-
-- Basic Recursion
-- Factorial
-- Fibonacci
-- Sum of N Numbers
-- Binary Search (Recursive)
-- Tower of Hanoi
-
----
-
-## 05. File Handling
-
-- Reading Files
-- Writing Files
-- Appending Data
-- File Streams
-- Student Record System
+The next programs will continue with C-style string operations before moving on to the next intermediate C++ concepts.
 
 ---
 
-## 06. Object-Oriented Programming
-
-### Basics
-
-- Classes
-- Objects
-- Constructors
-- Destructors
-
-### OOP Concepts
-
-- Encapsulation
-- Abstraction
-- Inheritance
-- Polymorphism
-
-### Advanced
-
-- Function Overloading
-- Operator Overloading
-- Friend Functions
-- Static Members
-
----
-
-# Skills Learned
-
-- Memory Management
-- Pointer Operations
-- String Manipulation
-- Custom Data Types
-- Recursion
-- File Handling
-- Object-Oriented Programming
-
----
-
-# Next Phase
-
-- STL
-- Vector
-- Stack
-- Queue
-- Linked List
-- Trees
-- Graphs
-- Algorithms
-- LeetCode
-- Competitive Programming
+**Progress:** `65 / 500+`
