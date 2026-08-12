@@ -1,58 +1,195 @@
-# Phase 2 — Intermediate C++
+# C++ Learning Journey
 
-This folder contains programs covering intermediate C++ concepts.
-The programs continue from Program 51 and gradually introduce more advanced concepts through practice.
+A structured collection of C++ programs documenting my progress from programming fundamentals to DSA and competitive programming.
 
-## Programs
+The goal is to build strong C++ fundamentals through hands-on practice rather than simply following tutorials.
 
-### Pointers — 51 to 60
+## Progress
 
-| No. | Program | Concept |
-| --- | --- | --- |
-| 51 | Pointer Basics | Pointer declaration, addresses and dereferencing |
-| 52 | Modify Value Using Pointer | Modifying variables through pointers |
-| 53 | Pointer Reassignment | Changing what a pointer points to |
-| 54 | Swap Using Pointers | Passing pointers to functions |
-| 55 | Array and Pointer Basics | Relationship between arrays and pointers |
-| 56 | Pointer Arithmetic | Incrementing and moving pointers |
-| 57 | Array Traversal Using Pointers | Traversing arrays with pointers |
-| 58 | Sum Array Using Pointer Function | Passing arrays through pointers |
-| 59 | Dynamic Memory Allocation | `new` and `delete[]` |
-| 60 | Pointer Array Toolkit | Combining pointers, functions and dynamic memory |
+| Phase | Programs | Status |
+| --- | ---: | --- |
+| Phase 1 — Basics | 01–50 | Complete |
+| Phase 2 — Intermediate | 51–70 | Complete |
+| Phase 3 — STL & DSA | 71+ | Upcoming |
 
-### Strings — 61 to 65
+**Current milestone: 70 programs completed.**
 
-| No. | Program | Concept |
-| --- | --- | --- |
-| 61 | String Length | Finding length using `'\0'` |
-| 62 | Reverse String | Reversing a string in place |
-| 63 | Palindrome String | Comparing characters from both ends |
-| 64 | Count Vowels | Character checking and counting |
-| 65 | Copy String | Copying strings using character arrays |
+## Phase 1 — Basics
 
-## Current Progress
+Programs 01–50 focus on building the fundamental programming concepts required for C++.
 
-- **Programs completed:** 65
-- **Pointers:** 10/10 complete
-- **Strings:** 5/10 complete
-- **Current program:** 65
+### Topics Covered
 
-## Topics Covered
+- C++ syntax and program structure
+- Variables and data types
+- Input and output
+- Arithmetic and logical operators
+- Conditional statements
+- Loops
+- Number-based problems
+- Pattern printing
+- Arrays
+- Linear search
+- Binary search
+- Functions
+- Basic sorting algorithms
 
-- Pointers
-- Pointer arithmetic
+### Programs
+
+| Range | Topics |
+| --- | --- |
+| 01–10 | C++ Basics and Basic Logic |
+| 11–15 | Number Problems |
+| 16–18 | Patterns |
+| 19–23 | Arrays and Searching |
+| 24–35 | Functions and Number Logic |
+| 36–47 | Array Functions |
+| 48–50 | Bubble, Selection and Insertion Sort |
+
+## Phase 2 — Intermediate
+
+Programs 51–70 introduce pointers, dynamic memory, pointer-based array manipulation, and C-style strings.
+
+### Pointers and Dynamic Arrays
+
+Programs 51–60 cover:
+
+- Basic pointers
+- Dereferencing
+- Modifying values through pointers
+- Pointer reassignment
+- Swapping using pointers
 - Arrays and pointers
-- Functions with pointers
-- Dynamic memory allocation
-- C-style strings
+- Pointer arithmetic
+- Passing arrays to functions using pointers
+- Dynamic arrays
+- `new[]` and `delete[]`
+- Menu-driven array programs
+
+### Programs 51–60
+
+| Program | Topic |
+| --- | --- |
+| 51 | Basic Pointers |
+| 52 | Modify Value Using Pointer |
+| 53 | Pointer Reassignment |
+| 54 | Swap Using Pointers |
+| 55 | Array and Pointer Basics |
+| 56 | Pointer Arithmetic |
+| 57 | Traverse Array Using Pointers |
+| 58 | Sum Array Using Pointer Function |
+| 59 | Dynamic Array |
+| 60 | Pointer Array Toolkit |
+
+### C-Style Strings
+
+Programs 61–70 introduce character arrays and manual string manipulation.
+
+### Programs 61–70
+
+| Program | Topic |
+| --- | --- |
+| 61 | Find String Length |
+| 62 | Reverse String |
+| 63 | Check String Palindrome |
+| 64 | Count Vowels |
+| 65 | Copy String |
+| 66 | Compare Strings |
+| 67 | Concatenate Strings |
+| 68 | Character Frequency |
+| 69 | Remove Spaces |
+| 70 | String Toolkit |
+
+### C-Style String Concepts
+
+- Character arrays
+- Null terminator `'\0'`
 - String traversal
-- Character comparison
-- Basic string manipulation
+- `cin.getline()`
+- String length
+- Reversing strings in-place
+- Palindrome checking
+- Character frequency
+- Copying strings
+- Comparing strings
+- Concatenating strings
+- Removing characters in-place
+- Two-index techniques
+- Reusable functions
+- Functions calling other functions
+- Menu-driven programs
+
+## Program 70 — String Toolkit
+
+Program 70 combines the string functions from Programs 61–69 into one menu-driven program.
+
+The toolkit provides:
+
+1. Find Length
+2. Reverse String
+3. Check Palindrome
+4. Count Vowels
+5. Count Character
+6. Concatenate String
+7. Remove Spaces
+8. Copy String
+9. Exit
+
+This program brings together several concepts learned throughout Phase 2:
+
+- Functions
+- Character arrays
+- `'\0'`
+- In-place modification
+- Function reuse
+- Menu-driven logic
+- `switch`
+- `do-while`
+- Passing arrays to functions
+
+## Development Approach
+
+Each program is written and tested individually.
+
+The progression generally follows:
+
+1. Learn a concept.
+2. Write a small program using it.
+3. Modify and debug the program.
+4. Create functions from repeated logic.
+5. Combine multiple functions into larger programs.
+6. Gradually move toward problem solving and DSA.
 
 ## Upcoming
 
-The next programs will continue with C-style string operations before moving on to the next intermediate C++ concepts.
+The next stage will move away from C-style strings and introduce modern C++ features.
 
----
+Planned topics include:
 
-**Progress:** `65 / 500+`
+- `std::string`
+- String methods
+- STL containers
+- `vector`
+- `pair`
+- `stack`
+- `queue`
+- `set`
+- `map`
+- Iterators
+- Algorithms
+- More advanced problem solving
+- Beginner competitive programming
+
+## Long-Term Goal
+
+The long-term goal of this repository is to progress from basic C++ programs to solving DSA and competitive programming problems independently.
+
+The progression will be:
+
+C++ Fundamentals → Intermediate C++ → STL → DSA → Problem Solving → Competitive Programming
+
+## Milestone
+
+**70 programs completed.**
+
+Next milestone: **100 programs.**
